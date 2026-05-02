@@ -75,7 +75,7 @@ nav {
 }
 
 .nav-links a:hover {
-    color: var(--accent);
+    color: var(--secondary);
 }
 
 .nav-links a:hover::after {
@@ -144,7 +144,6 @@ section {
     flex-wrap: wrap;
     gap: 30px;
     justify-content: center;
-    position: relative;
 }
 
 .portofolio-child {
@@ -153,6 +152,7 @@ section {
     overflow: hidden;
     box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
     transition: var(--transition);
+    width: 500px;
 }
 
 .portofolio-child:hover {
@@ -166,10 +166,10 @@ section {
 }
 
 .portofolio-info {
-    padding: 15px;
+    padding: 20px;
 }
 
-.portofolio-info h3 {
+.portofolio-info h2 {
     margin-bottom: 10px;
     font-size: 1.2rem;
 }
@@ -178,17 +178,167 @@ section {
     font-size: 0.9rem;
     color: var(--light);
     line-height: 1.4;
+    margin-bottom: 20px;
 }
 
-.contact {
-    background: royalblue;
+
+
+
+.contact-parent {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    flex-wrap: wrap;
+    border-radius: 20px;
+    background: rgba(44, 62, 80, 0.9);
+    padding: 30px;
+    margin: 20px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
 }
 
 .contact-info {
-    background: saddlebrown;
+    max-width: 400px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+.contact-info h2 {
+    margin-bottom: 20px
+
+}
+
+.contact-info p {
+    font-size: 1rem;
+    color: var(--light);
+    line-height: 1.6;
+    margin-bottom: 20px
 }
 
 .contact-form {
-    background: yellow;
+    max-width: 400px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+.contact-form h2 {
+    margin-bottom: 20px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: none;
+    border-radius: 5px;
+    background: var(--light);
+    color: var(--dark);
+}
+
+.contact-form textarea {
+    height: 100px;
+    resize: none;
+}
+
+.contact-form button {
+    width: 100%;
+    padding: 10px;
+    background: var(--secondary);
+    color: var(--light);
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.contact-form button:hover {
+    background: var(--accent);
+    transform: translateY(-5px);
+}
+
+
+.footer {
+    background: rgba(44, 62, 80, 0.9);
+    padding: 70px 0;
+}
+
+.container-footer {
+    max-width: 1170px;
+    margin: auto;
+}
+
+ul {
+    list-style: none;
+}
+
+.row {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.footer-col {
+    width: 25%;
+    padding: 0 15px;
+}
+
+.footer-col h4 {
+    font-size: 18px;
+    color: #ffff;
+    text-transform: capitalize;
+    margin-bottom: 35px;
+    font-weight: 500;
+    position: relative;
+    cursor: pointer;
+}
+
+
+.footer-col ul li {
+    margin-bottom: 10px;
+}
+
+.footer-col ul li a {
+    font-size: 16px;
+    text-transform: capitalize;
+    color: #fff;
+    text-decoration: none;
+    font-weight: 300;
+    color: #bbb;
+    display: block;
+    transition: all 0.3s ease;
+}
+
+.footer-col ul li a:hover {
+    color: #fff;
+    padding-left: 8px;
+}
+
+.footer-col .social-links a {
+    display: inline-block;
+    height: 40px;
+    width: 40px;
+    background: var(--secondary);
+    margin: 0 10px 10px 0;
+    text-align: center;
+    line-height: 40px;
+    border-radius: 50%;
+    color: #ffff;
+    transition: var(--transition);
+}
+
+.footer-col .social-links a:hover {
+    transform: translateY(-5px);
+    background: var(--accent);
+}
+
+.copy-right {
+    margin-top: 40px;
+    text-align: center;
+}
+
+html {
+    scroll-behavior: smooth;
 }
 

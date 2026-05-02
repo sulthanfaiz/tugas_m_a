@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
 </head>
 <body>
     <header>
@@ -13,7 +14,7 @@
                 <a href="#" class="logo">Portofolio</a>
                 <ul class="nav-links">
                     <li><a href="#home">home</a></li>
-                    <li><a href="#portofolio">portofolio</a></li>
+                    <li><a href="#portofolio">Karya</a></li>
                     <li><a href="#contact">contact</a></li>
                 </ul>
             </nav>
@@ -30,15 +31,15 @@
             <br>
             <p>Saya juga mahir dalam pengembangan back-end, menggunakan teknologi seperti Node.js dan Python untuk membangun aplikasi web yang kuat dan skalabel.</p>
             <br>
-            <a href="#about" class="btn">tentang saya</a>
-            <a href="#contact" class="btn">hubungi saya</a>
+            <a href="#portofolio" class="btn">Karya saya</a>
+            <a href="#contact" class="btn">Hubungi saya</a>
         </div>
     </section>
 
     <section class="portofolio" id="portofolio">
         <div class="container">
             <div class="section-title">
-                <h2>Portofolio</h2>
+                <h2>Karya saya</h2>
             </div>
             <div class="portofolio-parent">
 
@@ -47,9 +48,8 @@
                         <img src="img/China has opened the world's first hotel with its own 'private ocean'.jpg" alt="restaurant">
                     </div>
                     <div class="portofolio-info">
-                        <h2>Restaurant</h2>
-                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas, voluptate.</p>
-                        <br>
+                        <h2>Website Restaurant</h2>
+                        <p>menampilkan tampilan web dan menyediakan menu-menu restaurant beserta harganya dan bisa memesan secara online</p>
                         <a href="#" class="btn">Lihat Detail</a>
                     </div>
                 </div>
@@ -59,9 +59,8 @@
                         <img src="img/download (1).jpg" alt="caffee">
                     </div>
                     <div class="portofolio-info">
-                        <h2>Caffee</h2>
-                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas, voluptate.</p>
-                        <br>
+                        <h2>Website Caffee</h2>
+                        <p>menampilkan tampilan web dan menyediakan menu-menu caffe berserta harga dan bisa memesan melalui pesanan online</p>
                         <a href="#" class="btn">Lihat Detail</a>
                     </div>
                 </div>
@@ -71,9 +70,8 @@
                     <img src="img/University campus building stock photo_ Image of application - 21601082.jpg" alt="universitas">
                 </div>
                 <div class="portofolio-info">
-                    <h2>Universitas</h2>
-                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas, voluptate.</p>
-                    <br>
+                    <h2>Website Universitas</h2>
+                    <p>menampilkan tampilan web dan menyediakan pendaftaran calon mahasiswa baru, dan list mahasiswa yang lulus ataupun tidak</p>
                     <a href="#" class="btn">Lihat Detail</a>
                 </div>
             </div>
@@ -84,8 +82,7 @@
                 </div>
                 <div class="portofolio-info">
                     <h2>Website Rumah Sakit</h2>
-                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas, voluptate.</p>
-                    <br>
+                    <p>menampilkan tampilan web dan menyediakan layanan rumah sakit seperti mendaftarkan pasien secara online dll</p>
                     <a href="#" class="btn">Lihat Detail</a>
                 </div>
             </div>
@@ -101,27 +98,35 @@
             <div class="section-title">
                 <h2>Contact</h2>
             </div>
+            <div class="contact-parent">
             <div class="contact-info">
                 <h2>Informasi Kontak</h2>
                 <p>jika Anda memiliki pertanyaan atau ingin berkolaborasi, jangan ragu untuk menghubungi saya!</p>
                 <br>
                 <div class="detail-info">
                     <div class="item-info">
-                        <i class="fa-solid fa-location-dot"></i>
-                        <h4>Alamat</h4>
-                        <p>jl. jendral sudirman yogyakarta</p>
+                        <div>
+                            <h4>Alamat</h4>
+                            <p>tegal gede, pasirsari, cikarang selatan, bekasi, jawa barat, indonesia</p>
+                        </div>
                     </div>
                 </div> 
                 <div class="detail-info">
-                    <i class="fa-regular fa-envelope"></i>
-                    <h4>Email</h4>
-                    <p>sulthanfaiz30@gmail.com</p>
+                    <div class="item-info">
+                        <div>
+                            <h4>Email</h4>
+                            <p>sulthanfaiz30@gmail.com</p>
+                        </div>
+                    </div>
                 </div>
                 <div class="detail-info">
-                    <i class="fa-light fa-circle-phone"></i>
-                    <h4>Telepon</h4>
-                    <p>+62 852 1260 3690</p>
-                </div>               
+                    <div class="item-info">
+                        <div>
+                            <h4>Nomor Telepon</h4>
+                            <p>+62 852 1260 3690</p>
+                        </div>
+                    </div>
+                </div>
             </div>
             <div class="contact-form">
                 <h2>Kirim Pesan</h2>
@@ -134,7 +139,56 @@
                     <button type="submit" class="btn">Kirim</button>
                 </form>
             </div>
+            </div>
         </div>
     </section>
+
+    <footer class="footer">
+        <div class="container-footer">
+            <div class="row">
+                <div class="footer-col">
+                    <h4>company</h4>
+                    <ul>
+                        <li><a href="#">About</a></li>
+                        <li><a href="#">Jobs</a></li>
+                        <li><a href="#">For the Record</a></li>
+                        <li><a href="#">Legal</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>get help</h4>
+                    <ul>
+                        <li><a href="#">about us</a></li>
+                        <li><a href="#">our services</a></li>
+                        <li><a href="#">privacy.</a></li>
+                        <li><a href="#">blog</a></li>
+                        <li><a href="#">FAQs</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>online shop</h4>
+                    <ul>
+                        <li><a href="#">shoope</a></li>
+                        <li><a href="#">tokopedia</a></li>
+                        <li><a href="#">lazada</a></li>
+                        <li><a href="#">blibli</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>follow us</h4>
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/profile.php?id=61553002497834" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://x.com/SulthanFai3238" target="_blank"><i class="fab fa-twitter"></i></a>
+                        <a href="https://www.instagram.com/sulthanfaiz53/" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="https://github.com/sulthanfaiz" target="_blank"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="copy-right">
+            <p>&copy; 2026 Sulthan F. Abdurrahman. Hak Cipta Dilindungi</p>
+        </div>
+    </footer>
+
 </body>
 </html>
